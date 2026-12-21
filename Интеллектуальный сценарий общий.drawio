@@ -1,0 +1,91 @@
+<mxfile host="Electron">
+  <diagram name="1 · Сценарий" id="p1">
+    <mxGraphModel dx="2883" dy="1343" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#17344B;strokeColor=none;fontFamily=Arial;fontColor=#FFFFFF;fontSize=30;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" value="Составить маршрутные карты доставки заказов" vertex="1">
+          <mxGeometry height="72" width="1216" x="32" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="text;whiteSpace=wrap;html=0;arcSize=12;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=7;" value="ООО «Топ-Лес»   /   Фрагмент процесса от готовности оплаченных заказов до передачи одобренной карты" vertex="1">
+          <mxGeometry height="45" width="1202" x="38" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#E4F4EF;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Оплаченные заказы готовы к доставке" vertex="1">
+          <mxGeometry height="82" width="315" x="45" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#E9F2FA;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Система сверяет заказы, резерв на складе и доступные машины" vertex="1">
+          <mxGeometry height="82" width="348" x="443" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#E9F2FA;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Система строит варианты и проверяет вместимость и сроки" vertex="1">
+          <mxGeometry height="82" width="330" x="900" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rhombus;whiteSpace=wrap;html=0;arcSize=12;fillColor=#FCF1DD;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" value="Есть допустимый рейс?" vertex="1">
+          <mxGeometry height="110" width="330" x="900" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#FCF1DD;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Сообщить логисту о причине. Уточнить данные или сменить машину" vertex="1">
+          <mxGeometry height="78" width="344" x="445" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#E9F2FA;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Система выбирает кратчайший допустимый рейс и передаёт карту логисту" vertex="1">
+          <mxGeometry height="80" width="330" x="900" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="rhombus;whiteSpace=wrap;html=0;arcSize=12;fillColor=#FCF1DD;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" value="Логист одобряет карту?" vertex="1">
+          <mxGeometry height="100" width="348" x="443" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#FCF1DD;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Логист вносит правки. Система сохраняет изменения и пересчитывает маршрут" vertex="1">
+          <mxGeometry height="96" width="315" x="45" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#087D74;strokeColor=none;fontFamily=Arial;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;spacing=7;" value="Система фиксирует статус «Доставка одобрена»" vertex="1">
+          <mxGeometry height="80" width="348" x="443" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#E9F2FA;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Сотрудник склада получает карту, комплектует и отгружает заказы. Система обновляет остатки и статусы." vertex="1">
+          <mxGeometry height="88" width="470" x="45" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="rounded=1;whiteSpace=wrap;html=0;arcSize=12;fillColor=#E9F2FA;strokeColor=none;fontFamily=Arial;fontColor=#17344B;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=7;" value="Перевозчик получает карту и сообщает о доставке. Система фиксирует результат и уведомляет менеджера." vertex="1">
+          <mxGeometry height="88" width="517" x="710" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" edge="1" parent="1" source="6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" edge="1" parent="1" source="7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="8" value="Нет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" edge="1" parent="1" source="8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" source="7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="9" value="Да">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" source="9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="11" value="Правки">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" source="10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="12" value="Да">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25" edge="1" parent="1" source="12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;" target="14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26" edge="1" parent="1" source="11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;strokeWidth=2;strokeColor=#47716E;fontSize=14;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.15;entryY=1;" target="5" value="">
+          <mxGeometry relative="1" x="-0.0014" as="geometry">
+            <Array as="points">
+              <mxPoint x="202.5" y="361" />
+              <mxPoint x="390" y="361" />
+              <mxPoint x="390" y="262" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
