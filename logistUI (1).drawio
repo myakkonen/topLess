@@ -1,0 +1,175 @@
+<mxfile host="app.diagrams.net" modified="2026-12-08T11:34:00.000Z" agent="AI" version="24.0.0">
+  <diagram id="logist-gui-wireframe" name="GUI Логиста - Маршрутная карта">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <mxCell id="window_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#CED4DA;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="1080" height="740" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="navbar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#212529;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="1080" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="&lt;b&gt;ERP ЛОГИСТИКА&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="40" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav_1" value="&lt;b&gt;Маршрутные карты&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0D6EFD;strokeColor=none;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="230" y="40" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav_2" value="База данных заказов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#343A40;strokeColor=none;fontColor=#E9ECEF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="390" y="40" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav_3" value="Склады и запасы" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#343A40;strokeColor=none;fontColor=#E9ECEF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="40" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nav_4" value="База данных автопарка" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#343A40;strokeColor=none;fontColor=#E9ECEF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="40" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="user_profile" value="Логист: Смирнов А.В." style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ADB5BD;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="940" y="40" width="160" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="header_panel" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DEE2E6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="95" width="1040" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="back_btn" value="← К списку маршрутных карт" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#0D6EFD;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="75" y="100" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="doc_title" value="&lt;b&gt;МАРШРУТНАЯ КАРТА № МК-2026-084&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#212529;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="75" y="125" width="330" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="status_badge" value="Статус: Сформирована (Ожидает одобрения)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3CD;strokeColor=#FFECB5;fontColor=#664D03;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="410" y="130" width="250" height="26" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="btn_recalc" value="Пересчитать маршрут" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9ECEF;strokeColor=#CED4DA;fontColor=#212529;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="115" width="130" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_save" value="Сохранить изменения" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0D6EFD;strokeColor=none;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="115" width="130" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_approve" value="&lt;b&gt;✓ ОДОБРИТЬ КАРТУ&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#198754;strokeColor=none;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="960" y="115" width="125" height="38" as="geometry" />
+        </mxCell>
+
+        <mxCell id="zone_b" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DEE2E6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="185" width="560" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_b_title" value="&lt;b&gt;ПАРАМЕТРЫ РЕЙСА И ТРАНСПОРТА (БД Складов и Автопарка)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#495057;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="75" y="195" width="420" height="25" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="lbl_wh" value="Склад отгрузки:" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="75" y="230" width="130" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="inp_wh" value="Склад №1 (Центральный, ул. Промышленная, 4)   ▼" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#CED4DA;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="210" y="230" width="390" height="28" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_car" value="Автомобиль:" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="75" y="268" width="130" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="inp_car" value="ГАЗель Next (А123ВС 10) — Грузоподъёмность: 2000 кг / 14 м³   ▼" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#CED4DA;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="210" y="268" width="390" height="28" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_drv" value="Перевозчик:" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="75" y="306" width="130" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="inp_drv" value="Иванов Иван Иванович (Статус: Доступен)   ▼" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#CED4DA;align=left;spacingLeft=10;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="210" y="306" width="390" height="28" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_w" value="Загрузка по весу:" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="75" y="348" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bar_w_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9ECEF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="75" y="370" width="245" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="bar_w_fill" value="1850 / 2000 кг (92%)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFC107;strokeColor=none;fontSize=10;fontColor=#000000;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="75" y="370" width="225" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_v" value="Загрузка по объёму:" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="355" y="348" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bar_v_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E9ECEF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="355" y="370" width="245" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="bar_v_fill" value="11.0 / 14.0 м³ (78%)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#198754;strokeColor=none;fontSize=10;fontColor=#FFFFFF;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="355" y="370" width="190" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="zone_c" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DEE2E6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="415" width="560" height="335" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_c_title" value="&lt;b&gt;ТОЧКИ МАРШРУТА И ЗАКАЗЫ (БД Заказов)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#495057;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="75" y="425" width="300" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_add_order" value="+ Добавить заказ из БД" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E7F1FF;strokeColor=#0D6EFD;fontColor=#0D6EFD;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="450" y="425" width="150" height="28" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tbl_head" value="  №   |   Заказ     |          Адрес доставки          |  Окно приёмки  |   Вес    | Действ." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1F3F5;strokeColor=#DEE2E6;align=left;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="75" y="465" width="525" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_row1" value="  1    |  #10452   |  ул. Кирова, д. 10                   |  09:00 – 12:00   |  650 кг  |    [ ✕ ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DEE2E6;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="75" y="495" width="525" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_row2" value="  2    |  #10458   |  пр. Ленина, д. 44                 |  11:00 – 14:00   |  800 кг  |    [ ✕ ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DEE2E6;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="75" y="530" width="525" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_row3" value="  3    |  #10461   |  ш. Шуйское, д. 5                  |  13:00 – 16:00   |  400 кг  |    [ ✕ ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DEE2E6;align=left;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="75" y="565" width="525" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_hint" value="* Перетащите строки для ручного изменения порядка объезда точек доставки." style="text;html=1;align=left;verticalAlign=middle;fontColor=#6C757D;fontSize=11;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="75" y="610" width="450" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="zone_d" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DEE2E6;" vertex="1" parent="1">
+          <mxGeometry x="635" y="185" width="465" height="565" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_d_title" value="&lt;b&gt;ВИЗУАЛИЗАЦИЯ МАРШРУТА НА КАРТЕ&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontColor=#495057;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="650" y="195" width="300" height="25" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="map_canvas" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EBF3FA;strokeColor=#B6D4FE;" vertex="1" parent="1">
+          <mxGeometry x="650" y="230" width="435" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="map_water" value="Онежское озеро" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#CFE2FF;strokeColor=none;fontColor=#084298;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="930" y="250" width="140" height="260" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pt_wh" value="Склад №1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#212529;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="700" y="560" width="70" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="pt_1" value="1 (#10452)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0D6EFD;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="830" y="470" width="75" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="pt_2" value="2 (#10458)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0D6EFD;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="810" y="360" width="75" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="pt_3" value="3 (#10461)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0D6EFD;strokeColor=#FFFFFF;strokeWidth=2;fontColor=#FFFFFF;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="710" y="280" width="75" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="route_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0D6EFD;strokeWidth=3;endArrow=classic;" edge="1" parent="1" source="pt_wh" target="pt_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="route_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0D6EFD;strokeWidth=3;endArrow=classic;" edge="1" parent="1" source="pt_1" target="pt_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="route_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0D6EFD;strokeWidth=3;endArrow=classic;" edge="1" parent="1" source="pt_2" target="pt_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="map_summary" value="&lt;b&gt;Общий пробег:&lt;/b&gt; 48.5 км    |    &lt;b&gt;Расчётное время в пути:&lt;/b&gt; ~2 ч 15 мин" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8F9FA;strokeColor=#DEE2E6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="650" y="685" width="435" height="45" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
